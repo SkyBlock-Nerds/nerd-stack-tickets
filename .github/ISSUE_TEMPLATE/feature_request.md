@@ -4,6 +4,7 @@ about: Suggest an idea for any Nerd project
 title: ''
 labels: Untriaged
 assignees: Aerhhh, SocksM
+type: Feature
 
 ---
 
@@ -12,6 +13,7 @@ assignees: Aerhhh, SocksM
 - [ ] NerdWeb
 - [ ] OrangeJuice
 - [ ] Image generation on both NerdBot and NerdWeb ([aerh/McImageGen](https://github.com/aerhhh/MinecraftImageGenerator))
+<!-- Place an 'x' in between the square brackets to check one of the options (this is an invisible comment, no need to remove) -->
 
 **Describe the solution you'd like**
 A clear and concise description of what you want to happen.
